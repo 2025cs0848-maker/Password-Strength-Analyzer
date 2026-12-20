@@ -1,0 +1,19 @@
+
+# Password analysis database
+password_history.db
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment and secret files
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
